@@ -1,0 +1,1 @@
+Invenire is a social media platform designed for and used by developers. It is to aid the search for new teammates to tackle small or large scale projects, as well as keeping track and updated on what other developers are doing through our friends and status system. 
